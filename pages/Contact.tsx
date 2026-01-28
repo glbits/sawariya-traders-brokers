@@ -71,12 +71,7 @@ export const Contact: React.FC = () => {
                             </div>
                         </div>
 
-                        <div className="mt-12">
-                            {/* Google Maps Placeholder */}
-                            <div className="bg-slate-200 w-full h-64 rounded-xl flex items-center justify-center text-slate-500">
-                                [Google Maps Embed Would Go Here]
-                            </div>
-                        </div>
+
                     </div>
 
                     {/* Form */}

@@ -63,7 +63,7 @@ export const Performance: React.FC = () => {
         </div>
 
         {/* Detailed Table */}
-        <div className="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
+        {/* <div className="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
             <div className="px-6 py-4 border-b border-slate-100">
                 <h3 className="text-lg font-bold text-brand-navy">Month-wise Breakdown</h3>
             </div>
@@ -93,7 +93,7 @@ export const Performance: React.FC = () => {
                     </tbody>
                 </table>
             </div>
-        </div>
+        </div> */}
       </div>
     </div>
   );

@@ -11,10 +11,10 @@ export const Home: React.FC = () => {
         <div className="absolute inset-0 opacity-10 bg-[url('https://images.unsplash.com/photo-1611974765270-ca1258634369?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
           <h1 className="text-4xl md:text-6xl font-extrabold text-white tracking-tight mb-6">
-            Research-Driven Stock Market Advisory for <span className="text-brand-gold">Smarter Decisions.</span>
+            Research-Driven Stock Market Brokerage Firm for <span className="text-brand-gold">Smarter Decisions.</span>
           </h1>
           <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-8">
-            Equity • Intraday • Options • Swing • Long-Term Investment Research
+            Equity • Intraday • Options • Swing • Long-Term Investment
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Link to="/contact" className="px-8 py-3 bg-brand-gold text-brand-navy font-bold rounded-lg hover:bg-brand-lightGold transition-all transform hover:scale-105 shadow-lg">
@@ -56,33 +56,33 @@ export const Home: React.FC = () => {
             <h2 className="text-3xl font-bold text-brand-navy">Why Choose Sawariya Traders?</h2>
             <p>
 
-            “SAWARIYA TRADERS” Services is one of India's leading financial markets services company, providing
-a bouquet of capital market services including securities broking, depository, equity research, derivative,
-commodity trading, currency futures. The services are provided by both off-line distribution channels.
-Which ensures premium quality service to our clients through various branches spread across India.
-Our broking models helps to minimize brokerage to never before seen levels as the client thought to incur
-the lowest cost and enjoy only the best returns in off-line share trading
+              “SAWARIYA TRADERS” Services is one of India's leading financial markets services company, providing
+              a bouquet of capital market services including securities broking, depository, equity research, derivative,
+              commodity trading, currency futures. The services are provided by both off-line distribution channels.
+              Which ensures premium quality service to our clients through various branches spread across India.
+              Our broking models helps to minimize brokerage to never before seen levels as the client thought to incur
+              the lowest cost and enjoy only the best returns in off-line share trading
             </p>
             <div className="w-20 h-1 bg-brand-gold mx-auto mt-4"></div>
-            <p className="mt-4 text-slate-600">We don't gamble. We research.</p>
+            <p className="mt-4 text-slate-600"></p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <FeatureCard 
+          <div className="flex justify-center gap-8 flex-wrap">
+            {/* <FeatureCard
               icon={<BarChart className="text-brand-gold w-8 h-8" />}
               title="Data-Driven Calls"
               desc="Based on technical & fundamental analysis, not rumors."
             />
-            <FeatureCard 
+            <FeatureCard
               icon={<Shield className="text-brand-gold w-8 h-8" />}
               title="Risk Management"
               desc="Every call comes with a defined Stop Loss & Target."
-            />
-            <FeatureCard 
+            /> */}
+            <FeatureCard
               icon={<TrendingUp className="text-brand-gold w-8 h-8" />}
               title="Live Support"
               desc="Real-time assistance during market hours via WhatsApp."
             />
-            <FeatureCard 
+            <FeatureCard
               icon={<Users className="text-brand-gold w-8 h-8" />}
               title="Transparent"
               desc="We publish legitimate performance reports monthly."
@@ -92,7 +92,7 @@ the lowest cost and enjoy only the best returns in off-line share trading
       </section>
 
       {/* Services Preview */}
-      <section className="py-20 bg-white">
+      {/* <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-end mb-12">
             <div>
@@ -103,7 +103,7 @@ the lowest cost and enjoy only the best returns in off-line share trading
               View All Services <ArrowRight className="ml-2 w-4 h-4" />
             </Link>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {SERVICES.map((service) => (
               <div key={service.id} className="border border-slate-100 rounded-xl p-6 hover:shadow-xl transition-shadow bg-slate-50">
@@ -122,27 +122,27 @@ the lowest cost and enjoy only the best returns in off-line share trading
             </Link>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Testimonials */}
       <section className="py-20 bg-brand-navy text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-12">What Our Clients Say</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <TestimonialCard 
-              name="Rahul Sharma" 
-              role="Intraday Trader" 
-              text="Apex Capital's levels are pinpoint. Their risk management rules saved my capital during the crash." 
+            <TestimonialCard
+              name="Rahul Sharma"
+              role="Intraday Trader"
+              text="Sawariya Traders levels are pinpoint. Their risk management rules saved my capital during the crash."
             />
-            <TestimonialCard 
-              name="Priya Patel" 
-              role="Swing Trader" 
-              text="I have a full-time job, so I can't track the market. Their BTST calls are perfect for my schedule." 
+            <TestimonialCard
+              name="Priya Patel"
+              role="Swing Trader"
+              text="I have a full-time job, so I can't track the market. Their BTST calls are perfect for my schedule."
             />
-            <TestimonialCard 
-              name="Amit Verma" 
-              role="Investor" 
-              text="Finally an advisory that talks about risk first and profit second. Highly professional team." 
+            <TestimonialCard
+              name="Amit Verma"
+              role="Investor"
+              text="Finally an brokerage firm that talks about risk first and profit second. Highly professional team."
             />
           </div>
         </div>
@@ -152,7 +152,7 @@ the lowest cost and enjoy only the best returns in off-line share trading
       <section className="py-16 bg-brand-gold">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold text-brand-navy mb-4">Start Your Profitable Journey Today</h2>
-          <p className="text-brand-navy/80 mb-8 text-lg">Join 2,000+ smart traders who trust our research.</p>
+          <p className="text-brand-navy/80 mb-8 text-lg">Join 2,000+ smart traders who trust our brokerage firm.</p>
           <div className="flex justify-center gap-4">
             <Link to="/services#plans" className="px-8 py-3 bg-brand-navy text-white font-bold rounded-lg hover:bg-slate-800 transition-all shadow-lg">
               View Pricing
@@ -161,10 +161,10 @@ the lowest cost and enjoy only the best returns in off-line share trading
         </div>
       </section>
 
-       {/* Disclaimer Banner */}
-       <div className="bg-slate-200 py-4 px-4 text-center text-xs text-slate-500">
-         <p>Disclaimer: Stock market investments are subject to market risks. Past performance is not indicative of future results. We are a SEBI registered research analyst.</p>
-       </div>
+      {/* Disclaimer Banner */}
+      <div className="bg-slate-200 py-4 px-4 text-center text-xs text-slate-500">
+        <p>Disclaimer: Stock market investments are subject to market risks. Past performance is not indicative of future results. We are a SEBI registered brokerage firm.</p>
+      </div>
     </div>
   );
 };

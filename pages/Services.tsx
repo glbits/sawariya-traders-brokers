@@ -7,11 +7,11 @@ export const Services: React.FC = () => {
   return (
     <div className="bg-slate-50 min-h-screen">
       <div className="bg-brand-navy py-16 text-center text-white">
-        <h1 className="text-4xl font-bold">Our Advisory Services</h1>
+        <h1 className="text-4xl font-bold">Our Broking Services</h1>
         <p className="mt-4 text-slate-300">Choose the segment that fits your trading style and capital.</p>
       </div>
       {/* Pricing / Plans section moved up to appear before the services list */}
-      <div id="plans" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      {/* <div id="plans" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="bg-slate-50">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {PRICING.map((plan) => (
@@ -58,7 +58,7 @@ export const Services: React.FC = () => {
             <Link to="/contact" className="text-brand-gold font-bold hover:underline">Contact us for details →</Link>
           </div>
         </div>
-      </div>
+      </div> */}
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
         {/* Zero Cost Account Opening Section */}
@@ -225,7 +225,7 @@ export const Services: React.FC = () => {
           </div>
         </div>
 
-        {SERVICES.map((service, index) => (
+        {/* {SERVICES.map((service, index) => (
           <div key={service.id} id={service.id} className={`flex flex-col lg:flex-row gap-12 items-start ${index % 2 !== 0 ? 'lg:flex-row-reverse' : ''}`}>
             <div className="flex-1 bg-white p-8 rounded-2xl shadow-sm border border-slate-100 w-full">
               <div className="flex items-center gap-4 mb-6">
@@ -291,7 +291,7 @@ export const Services: React.FC = () => {
               </div>
             </div>
           </div>
-        ))}
+        ))} */}
       </div>
 
       {/* Pricing / Plans section merged into Services */}
